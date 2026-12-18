@@ -1,0 +1,19 @@
+voice-chat-app/
+│
+├── backend/
+│   ├── src/
+│   │   ├── server.js
+│   │   ├── prisma.js
+│   │   ├── auth.js
+│   │   ├── wallet.js
+│   │   └── admin.js
+│   ├── prisma/
+│   │   └── schema.prisma
+│   ├── package.json
+│   └── .env
+│
+├── mobile/
+│   └── Flutter Application
+│
+└── admin-panel/
+    └── Admin Dashboard
